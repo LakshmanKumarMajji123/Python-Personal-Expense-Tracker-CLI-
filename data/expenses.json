@@ -1,0 +1,98 @@
+[
+  {
+    "date": "2026-03-02",
+    "amount": 120.0,
+    "category": "Travel",
+    "description": "Uber Auto"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": 250.0,
+    "category": "Food",
+    "description": "Lunch at restaurant"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": 1500.0,
+    "category": "Shopping",
+    "description": "Purchased new shoes"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": 80.0,
+    "category": "Food",
+    "description": "Evening snacks"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": 500.0,
+    "category": "Bills",
+    "description": "Mobile recharge"
+  },
+  {
+    "date": "2026-03-07",
+    "amount": 200.0,
+    "category": "Travel",
+    "description": "Petrol"
+  },
+  {
+    "date": "2026-03-08",
+    "amount": 350.0,
+    "category": "Entertainment",
+    "description": "Movie ticket"
+  },
+  {
+    "date": "2026-03-09",
+    "amount": 1200.0,
+    "category": "Groceries",
+    "description": "Monthly groceries"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": 100.0,
+    "category": "Food",
+    "description": "Breakfast"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": 750.0,
+    "category": "Health",
+    "description": "Pharmacy"
+  },
+  {
+    "date": "2026-03-12",
+    "amount": 300.0,
+    "category": "Travel",
+    "description": "Bus ticket"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": 450.0,
+    "category": "Food",
+    "description": "Dinner with friends"
+  },
+  {
+    "date": "2026-03-14",
+    "amount": 2000.0,
+    "category": "Shopping",
+    "description": "Purchased headphones"
+  },
+  {
+    "date": "2026-03-15",
+    "amount": 600.0,
+    "category": "Bills",
+    "description": "Electricity bill"
+  },
+  {
+    "date": "2026-03-16",
+    "amount": 90.0,
+    "category": "Food",
+    "description": "Tea and snacks"
+  },
+  {
+    "date": "2026-12-26",
+    "amount": 800.0,
+    "category": "travel",
+    "description": "bus"
+  }
+]

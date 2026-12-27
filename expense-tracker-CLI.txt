@@ -1,0 +1,28 @@
+#creating virtual environment
+venv = Python command to create a virtual environment.
+.venv = Name of the environment folder.
+
+1. Creating virtual environment
+eg: python -m venv lakshman 
+ - python venv .venv(.venv is just an foldername )
+
+2. Activate your virtual environment
+
+
+
+#PIP
+PIP = Package Installer for Python.
+It is a tool that helps you install external libraries (packages) into your Python environment.
+Think of it like the Google Play Store on your mobile.
+- Play Store → Installs mobile apps.
+- PIP → Installs Python packages.
+2. Why do we need PIP?
+Imagine you're developing an AI application.
+
+You need:
+- pandas → To work with data.
+- numpy → To perform mathematical operations.
+- requests → To communicate with APIs.
+- openai → To use OpenAI APIs.
+Instead of writing all these functionalities yourself, you can install ready-made packages using PIP.
+eg: pip install pandas
